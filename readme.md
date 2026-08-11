@@ -1,1 +1,1 @@
-hello world
+mkdir GIT_REPOS
